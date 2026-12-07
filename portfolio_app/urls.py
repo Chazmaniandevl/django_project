@@ -20,10 +20,10 @@ urlpatterns = [
     path('portfolio/delete/<int:pk>/', views.PortfolioDeleteView.as_view(), name='portfolio-delete'),#deletion
 
 #project paths \/
-    path('project/<int:pk>/', views.ProjectDetailView.as_view(), name='project-detail'),
-    path('project/create/<int:pk>/', views.ProjectCreateView.as_view(), name='project-create'),
-    path('project/update/<int:pk>/', views.ProjectUpdateView.as_view(), name='project-update'),
-    path('project/delete/<int:pk>/', views.ProjectDeleteView.as_view(), name='project-delete'),
+    path('project/<int:pk>/', views.ProjectDetailView.as_view(), name='project-detail'), #single proj
+    path('project/create/<int:pk>/', views.ProjectCreateView.as_view(), name='project-create'),# create proj
+    path('project/update/<int:pk>/', views.ProjectUpdateView.as_view(), name='project-update'),#update proj
+    path('project/delete/<int:pk>/', views.ProjectDeleteView.as_view(), name='project-delete'),#delete proj
 
     
 ]

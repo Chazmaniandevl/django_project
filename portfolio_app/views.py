@@ -132,3 +132,4 @@ class ProjectDeleteView(DeleteView):
     model = Project
     template_name_suffix = '_confirm_delete'
     success_url = reverse_lazy('student_list')
+

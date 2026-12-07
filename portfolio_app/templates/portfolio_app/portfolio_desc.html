@@ -18,7 +18,7 @@
         <li>No Projects Found</li>
     {% endfor %}
     <li> <a href="{% url 'project-create' current_portfolio.pk %}"> create new project? </a></li>
-</ul>
-   <p> <a href="{% url 'portfolio-update' current_portfolio.pk %}"> update</a></p>
-   <p> <a href="{% url 'portfolio-delete' current_portfolio.pk %}">Delete portfolio</a></p>
+    </ul>
+    <p> <a href="{% url 'portfolio-update' current_portfolio.pk %}"> update</a></p>
+    <p> <a href="{% url 'portfolio-delete' current_portfolio.pk %}">Delete portfolio</a></p>
 {% endblock %}
